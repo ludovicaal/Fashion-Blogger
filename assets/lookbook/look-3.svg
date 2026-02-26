@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#ffffff"/>
+  <g fill="#c9a227" opacity="0.14"><circle cx="1180" cy="520" r="320"/></g>
+  <g fill="none" stroke="#111018" stroke-opacity="0.12" stroke-width="10">
+    <rect x="260" y="300" width="760" height="420" rx="90"/>
+    <path d="M360 420h560"/>
+    <path d="M360 520h420"/>
+  </g>
+  <text x="120" y="170" font-family="ui-serif, Georgia, serif" font-size="68" font-weight="800" fill="#111018">Lookbook 03</text>
+  <text x="120" y="230" font-family="ui-sans-serif, system-ui" font-size="28" font-weight="750" fill="#6f6b7a">evening minimal</text>
+</svg>

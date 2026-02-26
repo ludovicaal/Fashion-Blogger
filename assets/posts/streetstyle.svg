@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#ffffff"/>
+  <g fill="#f2c7c7" opacity="0.35"><circle cx="520" cy="520" r="260"/></g>
+  <g fill="none" stroke="#111018" stroke-opacity="0.12" stroke-width="10">
+    <path d="M260 760 L520 420 L820 760 L1120 420 L1380 620"/>
+  </g>
+  <text x="120" y="170" font-family="ui-serif, Georgia, serif" font-size="72" font-weight="800" fill="#111018">Street style</text>
+  <text x="120" y="230" font-family="ui-sans-serif, system-ui" font-size="30" font-weight="750" fill="#6f6b7a">texture, layers, sneakers</text>
+</svg>
